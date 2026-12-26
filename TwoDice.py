@@ -33,12 +33,12 @@ class TwoDiceWindow(QWidget):
         self.info_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.dice_pictures = [
-            QPixmap("images/Dice-1.png").scaled(90, 90),
-            QPixmap("images/Dice-2.png").scaled(90, 90),
-            QPixmap("images/Dice-3.png").scaled(90, 90),
-            QPixmap("images/Dice-4.png").scaled(90, 90),
-            QPixmap("images/Dice-5.png").scaled(90, 90),
-            QPixmap("images/Dice-6.png").scaled(90, 90)
+            QPixmap("Dice-Images/Dice-1.png").scaled(90, 90),
+            QPixmap("Dice-Images/Dice-2.png").scaled(90, 90),
+            QPixmap("Dice-Images/Dice-3.png").scaled(90, 90),
+            QPixmap("Dice-Images/Dice-4.png").scaled(90, 90),
+            QPixmap("Dice-Images/Dice-5.png").scaled(90, 90),
+            QPixmap("Dice-Images/Dice-6.png").scaled(90, 90)
         ]
 
         
